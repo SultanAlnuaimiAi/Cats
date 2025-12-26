@@ -1,0 +1,13 @@
+# Ignore parent directory files
+../../../*
+../../*
+
+# Keep project files
+!*.html
+!*.css
+!*.js
+!*.jpeg
+!*.jpg
+!*.png
+!*.md
+!.gitignore
